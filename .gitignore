@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+data/
+*.dcm
+*.DCM
+LOCAL_ONLY*
+*id_mapping*
+checkpoints/
+results/
+*.pt
+*.pth
+*.npz
+*.npy
+*.zip
